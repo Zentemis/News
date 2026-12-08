@@ -1,74 +1,910 @@
 {
-  "generated": "2026-12-08T05:52:58.729535+00:00",
-  "count": 156,
+  "generated": "2026-12-08T17:24:54.397773+00:00",
+  "count": 139,
   "sources": [
-    "CNBC World",
-    "MarketWatch Economy",
-    "Cointelegraph",
-    "CoinDesk",
-    "Seeking Alpha",
-    "Investing.com Commodities",
-    "MarketWatch Top",
-    "The Block",
-    "Decrypt",
-    "CNBC Finance",
     "Yahoo Finance",
-    "CNBC Economy"
+    "Investing.com Commodities",
+    "CNBC Finance",
+    "MarketWatch Top",
+    "CNBC Economy",
+    "Seeking Alpha",
+    "CoinDesk",
+    "Cointelegraph",
+    "The Block",
+    "CNBC World",
+    "MarketWatch Economy"
   ],
   "articles": [
     {
-      "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-      "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+      "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+      "summary": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
       "source": "CNBC World",
       "category": "equities",
       "impact": "low",
-      "published": "2026-12-08T05:50:30+00:00"
+      "published": "2026-12-08T17:23:37+00:00"
     },
     {
-      "title": "Asia indexes in green as U.S. futures rebound",
+      "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+      "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T17:21:09+00:00"
+    },
+    {
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "source": "CNBC World",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:20:05+00:00"
+    },
+    {
+      "title": "Charter\u2019s stock is leading S&P 500 gainers, and Comcast\u2019s isn\u2019t far behind. Here\u2019s why.",
+      "summary": "AT&amp;T\u2019s broadband stumble has sent shares of Charter and Comcast surging.",
+      "url": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T17:19:00+00:00"
+    },
+    {
+      "title": "G-III expects fiscal 2027 net sales of about $2.85B amid Marc Jacobs integration and softer outerwear demand",
       "summary": "",
-      "url": "https://seekingalpha.com/news/4680194-asia-indexes-in-green-as-us-futures-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "url": "https://seekingalpha.com/news/4680443-g-iii-expects-fiscal-2027-net-sales-of-about-2_85b-amid-marc-jacobs-integration-and-softer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "source": "Seeking Alpha",
       "category": "equities",
       "impact": "low",
-      "published": "2026-12-08T05:30:48+00:00"
+      "published": "2026-12-08T17:16:48+00:00"
     },
     {
-      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "title": "NextEra, Dominion to end South Carolina nuclear plant surcharge early in merger agreement",
       "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "url": "https://seekingalpha.com/news/4680437-nextera-dominion-to-end-south-carolina-nuclear-plant-surcharge-early-in-merger-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:16:43+00:00"
+    },
+    {
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "source": "CNBC World",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:13:26+00:00"
+    },
+    {
+      "title": "US dollar holds near 21-month high as markets await Fed decision",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "medium",
+      "published": "2026-12-08T17:12:22+00:00"
+    },
+    {
+      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea?",
+      "summary": "\u201cI\u2019ve been applying for jobs for the last year, but nothing has worked out.\u201d",
+      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T17:11:00+00:00"
+    },
+    {
+      "title": "UK quantum computing contracts to benefit Quantinuum, IQM and Infleqtion, says BTIG",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4680438-uk-quantum-computing-contracts-to-benefit-quantinuum-iqm-and-infleqtion-says-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:10:55+00:00"
+    },
+    {
+      "title": "Ocular gains Fast Track status for wet AMD asset Axpaxli",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4680430-ocular-gains-fast-track-status-wet-amd-asset-axpaxli?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:09:17+00:00"
+    },
+    {
+      "title": "Apple App Store saw 7% revenue growth in November, UBS says",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:07:44+00:00"
+    },
+    {
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
       "source": "CoinDesk",
       "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-08T05:29:43+00:00"
+      "impact": "low",
+      "published": "2026-12-08T17:07:13+00:00"
     },
     {
-      "title": "China\u2019s trade surplus hits record $1.16 trillion as AI demand powers exports",
+      "title": "Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage)",
+      "summary": "The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading.",
+      "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-edges.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T17:05:50+00:00"
+    },
+    {
+      "title": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
+      "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed\u2019s rate decision and guidance, Talos warned.",
+      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "high",
+      "published": "2026-12-08T17:01:59+00:00"
+    },
+    {
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "source": "CNBC Finance",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:01:51+00:00"
+    },
+    {
+      "title": "Adyen NV edges higher amid renewed takeover speculation",
       "summary": "",
-      "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368",
+      "url": "https://seekingalpha.com/news/4680436-adyen-nv-edges-higher-amid-renewed-takeover-speculation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:01:11+00:00"
+    },
+    {
+      "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+      "summary": "The company is benefiting from AI data-center and defense demand, while debt, acquisitions and customer delays weigh on the stock.",
+      "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
+      "source": "CNBC World",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T17:01:00+00:00"
+    },
+    {
+      "title": "U.S. indexes move past choppiness, rising as Wall Street awaits Fed's decision",
+      "summary": "",
+      "url": "https://seekingalpha.com/news/4680363-sp500-nasdaq-composite-dow-jones-wall-street-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "equities",
+      "impact": "medium",
+      "published": "2026-12-08T16:59:35+00:00"
+    },
+    {
+      "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+      "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+      "source": "CNBC World",
+      "category": "geopolitical",
+      "impact": "medium",
+      "published": "2026-12-08T16:58:06+00:00"
+    },
+    {
+      "title": "Bessent says Iran\u2019s economy is collapsing as more sanctions target oil transport",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/us-issues-fresh-iran-sanctions-5073919",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "medium",
+      "published": "2026-12-08T16:55:35+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "medium",
+      "published": "2026-12-08T16:54:52+00:00"
+    },
+    {
+      "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash-5074182",
       "source": "Investing.com Commodities",
       "category": "commodities",
       "impact": "low",
-      "published": "2026-12-08T05:25:03+00:00"
+      "published": "2026-12-08T16:54:39+00:00"
     },
     {
-      "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration",
+      "title": "\u2018Apologize, apologize\u2019 \u2014 a fiery Cramer on Jensen Huang\u2019s misstep with senators",
+      "summary": "CNBC's Jim Cramer on Tuesday unloaded on Jensen Huang over how he conducted himself during last week's Senate testimony.",
+      "url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
+      "source": "CNBC World",
+      "category": "geopolitical",
+      "impact": "low",
+      "published": "2026-12-08T16:53:04+00:00"
+    },
+    {
+      "title": "Exclusive-US halts contributions to Ebola hazard bonuses, calls on DRC to do more",
       "summary": "",
-      "url": "https://www.investing.com/news/economy-news/trump-says-kennedy-center-with-neoclassical-columns-just-one-concept-under-consideration-5072357",
+      "url": "https://www.investing.com/news/economy-news/exclusiveus-halts-contributions-to-ebola-hazard-bonuses-calls-on-drc-to-do-more-5074280",
       "source": "Investing.com Commodities",
       "category": "commodities",
       "impact": "low",
-      "published": "2026-12-08T05:24:43+00:00"
+      "published": "2026-12-08T16:49:16+00:00"
     },
     {
-      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "summary": "Kalshi and S&amp;P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
+      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "source": "CNBC Finance",
+      "category": "equities",
+      "impact": "low",
+      "published": "2026-12-08T16:48:19+00:00"
+    },
+    {
+      "title": "Digital Advertising Revenue Growth Strengthens ATS Segment for Entravision Corporation (EVC)",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by con...",
+      "url": "https://finance.yahoo.com/media-advertising/articles/digital-advertising-revenue-growth-strengthens-164123059.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:41:23+00:00"
+    },
+    {
+      "title": "UK Tax Concerns and Brazil Online Gaming Ban Pulled Back Inspired Entertainment (INSE) in Q3",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by con...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-tax-concerns-brazil-online-163736563.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:37:36+00:00"
+    },
+    {
+      "title": "Do You Believe in the Growth Prospectus of Artesian Resources Corp. (ARTNA)?",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by con...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/believe-growth-prospectus-artesian-resources-163550790.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:35:50+00:00"
+    },
+    {
+      "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+      "summary": "Zcash holders signal support for three measures aimed at mitigating future cryptographic threats.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T16:35:39+00:00"
+    },
+    {
+      "title": "GRAIL (GRAL): Positive FDA Advisory Committee Vote Brings GRAIL Galleri Test Closer to Approval",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by con...",
+      "url": "https://finance.yahoo.com/healthcare/articles/grail-gral-positive-fda-advisory-163316612.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:33:16+00:00"
+    },
+    {
+      "title": "What Just Happened To SiTime Stock?",
+      "summary": "SiTime stock fell 8% on Monday, Dec 7, a day the S&amp;P 500 slipped 1%. Monday was also the first day SiTime's shares traded after the company split each one into three, and the drop came right after a 10% fall on Friday. A split doesn't change what the company is worth, so it doesn't explain th...",
+      "url": "https://www.trefis.com/stock/sitm/articles/632244/what-just-happened-to-sitime-stock/2026-12-08?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T16:33:01+00:00"
+    },
+    {
+      "title": "Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
+      "summary": "Investing.com -- Jefferies downgraded CSX and Canadian Pacific Kansas City to Hold and upgraded Landstar System to Buy in its 2027 transportation and logistics outlook note, telling investors it expects stock selection to matter more as the freight recovery continues.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cuts-csx-canadian-pacific-163225678.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:32:25+00:00"
+    },
+    {
+      "title": "Here\u2019s What Pulled Back Anterix (ATEX) in Q3",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose to 5.3% amidst macroeconomic and geopolitical challenges. ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pulled-back-anterix-atex-q3-163105721.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:31:05+00:00"
+    },
+    {
+      "title": "Is Comfort Systems Stock's Winning Streak Skill Or Luck?",
+      "summary": "Comfort Systems USA installs heating, air conditioning and electrical systems in commercial, industrial and institutional buildings. Its stock has beaten the S&amp;P 500 in each of the last five years, and a record like that looks like proof of an exceptional company. Of the 488 S&amp;P 500 stock...",
+      "url": "https://www.trefis.com/stock/fix/articles/632236/is-comfort-systems-stock-s-winning-streak-skill-or-luck/2026-12-08?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T16:30:55+00:00"
+    },
+    {
+      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
       "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+      "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T16:30:22+00:00"
+    },
+    {
+      "title": "Do Pfizer's Dividends Make Up For Its Five-Year Slide?",
+      "summary": "Pfizer Inc., the drugmaker behind cancer treatments, migraine drugs and pneumococcal vaccines, is a stock many people hold for its quarterly checks. The dividends it paid over the past year come to about 6% of Monday's share price. The share price itself has fallen far behind the market over five...",
+      "url": "https://www.trefis.com/stock/pfe/articles/632235/do-pfizer-s-dividends-make-up-for-its-five-year-slide/2026-12-08?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T16:24:35+00:00"
+    },
+    {
+      "title": "GATX Corporation (GATX) Nearly Doubles North American Railcar Fleet via Wells Fargo Portfolio Deal",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose to 5.3% amidst macroeconomic and geopolitical challenges. ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gatx-corporation-gatx-nearly-doubles-162118070.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:21:18+00:00"
+    },
+    {
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "summary": "The US SEC\u2019s proposed rules could make it easier for traditional financial firms to offer crypto services.",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T16:18:59+00:00"
+    },
+    {
+      "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+      "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T16:18:00+00:00"
+    },
+    {
+      "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+      "summary": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T16:18:00+00:00"
+    },
+    {
+      "title": "Genuine Parts Company (GPC) On Track for Q1 2027 Separation of Automotive and Industrial Businesses",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose to 5.3% amidst macroeconomic and geopolitical challenges. ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/genuine-parts-company-gpc-track-161713598.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:17:13+00:00"
+    },
+    {
+      "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324",
+      "summary": "Key Takeaways$1,000 put into Taiwan Semiconductor 10 years ago is worth $12,444 today, against $3,324 in the S&amp;P 500, both before dividends. Most of the gain came after 2019, as revenue rose 3.",
+      "url": "https://www.tikr.com/blog/1000-in-taiwan-semiconductor-10-years-ago-is-worth-12444-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261208-9hqc7fxq&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T16:16:17+00:00"
+    },
+    {
+      "title": "Peterson: Why this could be the last boring Fed meeting",
+      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "source": "CNBC Economy",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:05:05+00:00"
+    },
+    {
+      "title": "Wall Street Heads for an Average Year as AI Fears Spook Investors",
+      "summary": "The US stock market is heading toward an unusually average year as concerns over AI and economic uncertainty shake ...",
+      "url": "https://www.cryptoprowl.com/releases/wall-street-heads-for-an-average-year-as-ai-fears-spook-investors-8289?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T16:04:00+00:00"
+    },
+    {
+      "title": "Why AT&T\u2019s stock is falling in the wake of new financial projections",
+      "summary": "While AT&amp;T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
+      "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T16:03:00+00:00"
+    },
+    {
+      "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI\u2019s Sam Altman says he\u2019d think twice.",
+      "summary": "Sam Altman says it\u2019s now hard to look 10 or even three years ahead when it comes to investments.",
+      "url": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T15:54:00+00:00"
+    },
+    {
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T15:52:56+00:00"
+    },
+    {
+      "title": "DELL & 3 More Stocks With High Interest Coverage Ratios to Buy",
+      "summary": "DELL, EAT, LRN and CAH stand out with high interest coverage ratios, strong earnings growth potential and financial flexibility amid market uncertainty.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-3-more-stocks-high-155200906.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T15:52:00+00:00"
+    },
+    {
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+      "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T15:43:28+00:00"
+    },
+    {
+      "title": "\u2018AI is veering off course,\u2019 Microsoft executive says. Why this warning is different.",
+      "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
+      "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T15:37:00+00:00"
+    },
+    {
+      "title": "Beyond bitcoin: How Wall Street\u2019s biggest firms are shaping their crypto plans for 2027",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T15:30:25+00:00"
+    },
+    {
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk.",
+      "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T15:29:27+00:00"
+    },
+    {
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "source": "CNBC World",
+      "category": "equities",
+      "impact": "medium",
+      "published": "2026-12-08T15:27:32+00:00"
+    },
+    {
+      "title": "US third-quarter worker productivity revised sharply higher",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/us-thirdquarter-worker-productivity-revised-sharply-higher-5073790",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "low",
+      "published": "2026-12-08T15:24:19+00:00"
+    },
+    {
+      "title": "Canada\u2019s trade surplus narrows in October but stays strong on energy prices",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/canadas-trade-surplus-narrows-in-october-but-stays-strong-on-energy-prices-5073741",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "low",
+      "published": "2026-12-08T15:19:24+00:00"
+    },
+    {
+      "title": "It feels like December 2018 in the stock market ahead of the Fed decision \u2014 and investors should be worried",
+      "summary": "Should the S&amp;P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+      "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T15:18:00+00:00"
+    },
+    {
+      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T15:01:00+00:00"
+    },
+    {
+      "title": "Watch out: That letter warning you\u2019re about to lose Medicare coverage may not be a scam",
+      "summary": "Some 300,000 cancellation threats just went out \u2014 nearly all to U.S. citizens and green-card holders",
+      "url": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "medium",
+      "published": "2026-12-08T15:01:00+00:00"
+    },
+    {
+      "title": "A growing share of retirees say they saved far too little \u2014 and rising costs are hitting hard",
+      "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
+      "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "category": "macro",
+      "impact": "low",
+      "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "Senior Russian lawmaker says central bank\u2019s Nabiullina should be allowed to stay",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/senior-russian-lawmaker-says-central-banks-nabiullina-should-be-allowed-to-stay-5074069",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "low",
+      "published": "2026-12-08T14:54:19+00:00"
+    },
+    {
+      "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+      "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
+      "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T14:43:16+00:00"
+    },
+    {
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "source": "CNBC Economy",
+      "category": "macro",
+      "impact": "high",
+      "published": "2026-12-08T14:32:57+00:00"
+    },
+    {
+      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+      "summary": "Eligible UBS U.S. wealth clients can lend crypto to a Galaxy affiliate for repayment in spot crypto ETP shares.",
+      "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T14:31:14+00:00"
+    },
+    {
+      "title": "Slovakia plans \u20ac13 billion in government debt for 2027",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/slovakia-plans-13-billion-in-government-debt-for-2027-93CH-5073965",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "low",
+      "published": "2026-12-08T14:30:27+00:00"
+    },
+    {
+      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T14:21:33+00:00"
+    },
+    {
+      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+      "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
+      "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T14:20:01+00:00"
+    },
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T14:18:07+00:00"
+    },
+    {
+      "title": "Canada\u2019s trade surplus shrinks as aircraft and gold exports drive October decline",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/canadas-trade-surplus-shrinks-as-aircraft-and-gold-exports-drive-october-decline-5073845",
+      "source": "Investing.com Commodities",
+      "category": "commodities",
+      "impact": "low",
+      "published": "2026-12-08T14:02:10+00:00"
+    },
+    {
+      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T13:56:53+00:00"
+    },
+    {
+      "title": "Zcash poll sees near-unanimous support for quantum security measures",
+      "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders\u2019 role in determining security response.",
+      "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T13:43:40+00:00"
+    },
+    {
+      "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+      "summary": "The S&amp;P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+      "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+      "source": "CNBC World",
+      "category": "equities",
+      "impact": "medium",
+      "published": "2026-12-08T13:35:52+00:00"
+    },
+    {
+      "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+      "summary": "Explorer covers more than 9,700 stablecoins and tokenized real-world assets across more than 100 blockchain networks in 75 jurisdictions.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T13:31:02+00:00"
+    },
+    {
+      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "summary": "CoinMarketCap\u2019s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+      "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T13:30:00+00:00"
+    },
+    {
+      "title": "Bitcoin could be poised for a year-end rebound after a brutal sell-off, says Katie Stockton",
+      "summary": "Bitcoin\u2019s recent sell-off has weakened its long-term outlook, but the cryptocurrency could see a rebound before year-end.",
+      "url": "https://www.cnbc.com/2026/12/08/bitcoin-could-be-poised-for-a-year-end-rebound-after-a-brutal-sell-off-says-katie-stockton.html",
+      "source": "CNBC World",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T13:28:19+00:00"
+    },
+    {
+      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T13:15:42+00:00"
+    },
+    {
+      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+      "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "source": "CNBC World",
+      "category": "geopolitical",
+      "impact": "low",
+      "published": "2026-12-08T13:12:17+00:00"
+    },
+    {
+      "title": "Block\u2019s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+      "summary": "Block\u2019s self-custody wallet unit Bitkey said an attacker accessed 8,708 customer emails through third-party shipping provider AfterShip.",
+      "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T13:12:08+00:00"
+    },
+    {
+      "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+      "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "high",
+      "published": "2026-12-08T13:10:21+00:00"
+    },
+    {
+      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T12:49:16+00:00"
+    },
+    {
+      "title": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
       "source": "CoinDesk",
       "category": "crypto",
       "impact": "high",
-      "published": "2026-12-08T05:21:11+00:00"
+      "published": "2026-12-08T12:44:07+00:00"
+    },
+    {
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T12:33:11+00:00"
+    },
+    {
+      "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T12:30:00+00:00"
+    },
+    {
+      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+      "summary": "",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T12:15:00+00:00"
+    },
+    {
+      "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "summary": "Austria\u2019s financial regulator said Monday it had ordered KuCoin\u2019s Austrian entity to halt operations to ensure compliance with EU sanctions.",
+      "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T12:11:06+00:00"
+    },
+    {
+      "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T11:39:43+00:00"
+    },
+    {
+      "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "high",
+      "published": "2026-12-08T11:37:00+00:00"
+    },
+    {
+      "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T11:15:07+00:00"
+    },
+    {
+      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+      "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain\u2019s planned restart, a week after the $9.9 million exploit.",
+      "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T11:00:47+00:00"
+    },
+    {
+      "title": "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens",
+      "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
+      "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T10:31:57+00:00"
+    },
+    {
+      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+      "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "high",
+      "published": "2026-12-08T10:31:52+00:00"
+    },
+    {
+      "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T10:06:51+00:00"
+    },
+    {
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+      "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T10:03:06+00:00"
+    },
+    {
+      "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+      "summary": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
+      "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T09:48:52+00:00"
+    },
+    {
+      "title": "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump",
+      "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity\u2019s fund outweighed $120 million in withdrawals from BlackRock\u2019s IBIT.",
+      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T08:31:57+00:00"
+    },
+    {
+      "title": "DBS launches tokenized physical gold from as little as 1 gram",
+      "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+      "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "low",
+      "published": "2026-12-08T08:15:56+00:00"
+    },
+    {
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+      "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T07:43:49+00:00"
+    },
+    {
+      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+      "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T07:38:25+00:00"
+    },
+    {
+      "title": "Musk says bitcoin holders needn\u2019t panic over quantum threats, BlackRock and others back Bitcoin\u2019s security push, and more",
+      "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+      "source": "The Block",
+      "category": "crypto",
+      "impact": "medium",
+      "published": "2026-12-08T05:40:00+00:00"
     },
     {
       "title": "Anthropic, OpenAI discover \u2018serious\u2019 weakness in elliptic-curve cryptography: NYT",
@@ -80,15 +916,6 @@
       "published": "2026-12-08T05:13:03+00:00"
     },
     {
-      "title": "Meta rolls out on-device 'Scam Alert' feature on WhatsApp to flag suspicious unknown chats",
-      "summary": "",
-      "url": "https://seekingalpha.com/news/4680197-meta-rolls-out-on-device-scam-alert-feature-on-whatsapp-to-flag-suspicious-unknown-chats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-08T05:12:02+00:00"
-    },
-    {
       "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
       "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
@@ -96,537 +923,6 @@
       "category": "crypto",
       "impact": "medium",
       "published": "2026-12-08T05:11:37+00:00"
-    },
-    {
-      "title": "Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed block",
-      "summary": "",
-      "url": "https://seekingalpha.com/news/4680196-nvidia-lawyer-links-earliest-china-chip-diversion-concern-to-supermicro-disputes-jensen-huang-on-megaspeed-block?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-08T05:06:26+00:00"
-    },
-    {
-      "title": "Australia\u2019s RBA holds rates steady as inflation clouds outlook",
-      "summary": "",
-      "url": "https://seekingalpha.com/news/4680193-rba-holds-rates-at-485-as-inflation-clouds-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "equities",
-      "impact": "medium",
-      "published": "2026-12-08T05:05:03+00:00"
-    },
-    {
-      "title": "Tuesday's Economic Calendar",
-      "summary": "",
-      "url": "https://seekingalpha.com/news/4679916-tuesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin\u2019s cryptography",
-      "summary": "The proposal would introduce two new signature schemes and introduce a \u201ctripwire\u201d that disables one of them should its related elliptic curve also be broken.",
-      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-08T04:57:35+00:00"
-    },
-    {
-      "title": "China\u2019s trade surplus hits $1.16T as November exports rise 30.2%",
-      "summary": "",
-      "url": "https://seekingalpha.com/news/4680192-chinas-trade-surplus-hits-116t-as-november-exports-rise-302?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-08T04:55:03+00:00"
-    },
-    {
-      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-      "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
-      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-      "source": "CNBC World",
-      "category": "geopolitical",
-      "impact": "medium",
-      "published": "2026-12-08T04:48:03+00:00"
-    },
-    {
-      "title": "Tripadvisor taps former McKinsey partner Alex Dichter as interim CEO",
-      "summary": "",
-      "url": "https://seekingalpha.com/news/4680191-tripadvisor-taps-former-mckinsey-partner-alex-dichter-as-interim-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-08T04:47:33+00:00"
-    },
-    {
-      "title": "Australia\u2019s central bank keeps policy restrictive, markets eye earlier easing",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "low",
-      "published": "2026-12-08T04:30:19+00:00"
-    },
-    {
-      "title": "Aussie dollar near one-year low after RBA hold, Fed looms",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "medium",
-      "published": "2026-12-08T04:24:19+00:00"
-    },
-    {
-      "title": "China\u2019s November import growth hit five-year high, outpacing exports for second month",
-      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "source": "CNBC World",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T04:22:53+00:00"
-    },
-    {
-      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-      "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
-      "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T04:16:20+00:00"
-    },
-    {
-      "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "low",
-      "published": "2026-12-08T04:12:22+00:00"
-    },
-    {
-      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-      "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-      "source": "CNBC World",
-      "category": "macro",
-      "impact": "medium",
-      "published": "2026-12-08T04:08:35+00:00"
-    },
-    {
-      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-08T04:02:52+00:00"
-    },
-    {
-      "title": "Australia charges man who allegedly hired private investigator to spy for China",
-      "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-      "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-      "source": "CNBC World",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T04:02:20+00:00"
-    },
-    {
-      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-      "summary": "On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing Nvidia scandal and the end of potential merger talks between Tesla and SpaceX.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "high",
-      "published": "2026-12-08T03:59:24+00:00"
-    },
-    {
-      "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "medium",
-      "published": "2026-12-08T03:41:08+00:00"
-    },
-    {
-      "title": "X-Energy (XE) Stock Just Lost Its Momentum. Here\u2019s Why",
-      "summary": "X-Energy Inc. (NASDAQ:XE) is one of the 10 Stocks Investors Are Rushing to Dump. X-Energy extended its losing streak to a third consecutive day on Monday, slashing 13.13 percent more to finish at $7.41 apiece amid broader market pessimism dented by lingering concerns about AI infrastructure build...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-stock-just-032604839.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T03:26:04+00:00"
-    },
-    {
-      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-      "summary": "Founding members of the \u201cPost-Quantum Readiness Group\u201d will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
-      "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-08T03:22:43+00:00"
-    },
-    {
-      "title": "Why one Nvidia bull keeps less tech than the S&P 500",
-      "summary": "George Seay, founder and chairman of Annandale Capital, explains why he is buying select AI stocks while putting a greater share of his portfolio into energy.",
-      "url": "https://www.thestreet.com/investing/why-one-nvidia-bull-keeps-less-tech-than-the-sp-500?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T02:57:57+00:00"
-    },
-    {
-      "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat-5071996",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "medium",
-      "published": "2026-12-08T02:54:20+00:00"
-    },
-    {
-      "title": "U.S. State Department payment system hacked, shut down: NBC",
-      "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-      "source": "CNBC World",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T02:33:29+00:00"
-    },
-    {
-      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-      "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-      "source": "CNBC World",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-08T02:17:56+00:00"
-    },
-    {
-      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-      "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-      "source": "CNBC World",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-08T02:14:58+00:00"
-    },
-    {
-      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "low",
-      "published": "2026-12-08T02:06:24+00:00"
-    },
-    {
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-08T01:27:08+00:00"
-    },
-    {
-      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "low",
-      "published": "2026-12-08T01:18:27+00:00"
-    },
-    {
-      "title": "Japan\u2019s Q3 GDP contraction widens on weak exports, inventories",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
-      "source": "Investing.com Commodities",
-      "category": "commodities",
-      "impact": "low",
-      "published": "2026-12-08T01:12:34+00:00"
-    },
-    {
-      "title": "Is Netlist (NLST) A Bargain After Joining The NASDAQ Composite?",
-      "summary": "Netlist (NLST) has just been added to the NASDAQ Composite Index. This change can affect how index-tracking funds treat the stock and how often investors encounter it. Recent trading has been choppy for Netlist, with the share price falling around 14% over the past month and roughly 3% over 90 da...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/netlist-nlst-bargain-joining-nasdaq-011052485.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T01:10:52+00:00"
-    },
-    {
-      "title": "U.S. stock futures turn higher on AI, chips recovery; Fed in focus",
-      "summary": "Investing.com-- U.S. stock index futures turned positive on Monday evening, aided by a recovery in AI and chipmaking stocks, although gains were limited by anticipation of a Federal Reserve meeting.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "high",
-      "published": "2026-12-08T01:06:06+00:00"
-    },
-    {
-      "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
-      "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
-      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-08T00:57:41+00:00"
-    },
-    {
-      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-      "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
-      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-      "source": "CNBC World",
-      "category": "geopolitical",
-      "impact": "low",
-      "published": "2026-12-08T00:55:47+00:00"
-    },
-    {
-      "title": "Review & Preview: Tech Turbulence",
-      "summary": "Tesla and Nvidia led the market lower. Plus, SpaceX stock hits a key milestone.",
-      "url": "https://finance.yahoo.com/m/bce99cd8-1712-3f6c-b5b3-c81ff860c060/review-%26-preview%3A-tech.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T00:55:00+00:00"
-    },
-    {
-      "title": "SEGG Media Receives Expected Nasdaq Notice Regarding Late Third-Quarter Form 10-Q",
-      "summary": "Company has until February 1, 2027 to submit a compliance plan; no immediate effect on listingFORT WORTH, Texas, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Sports Entertainment Gaming Global Corporation (\"SEGG Media\" or the \"Company\") (Nasdaq: SEGG) today disclosed that on December 1, 2026, it received a ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/segg-media-receives-expected-nasdaq-004500192.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T00:45:00+00:00"
-    },
-    {
-      "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-      "summary": "The chip giant's stock is cheaper than when I called it a buy last month, and I like it less.",
-      "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T00:38:02+00:00"
-    },
-    {
-      "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
-      "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
-      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "medium",
-      "published": "2026-12-08T00:38:00+00:00"
-    },
-    {
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "summary": "It\u2019s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T00:27:00+00:00"
-    },
-    {
-      "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-      "summary": "Tesla called off merger talks with SpaceX.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T00:17:14+00:00"
-    },
-    {
-      "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
-      "summary": "Every investor tracks the stock that tanked, but no brokerage statement records the winner you talked yourself out of. Cramer says that invisible loss can rival the visible one, and your age decides which risk deserves your attention.",
-      "url": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-the-stocks-you-never-buy-can-be-among-your-biggest-investing-mistakes/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-08T00:07:51+00:00"
-    },
-    {
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "source": "CNBC World",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-07T23:29:43+00:00"
-    },
-    {
-      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T23:21:40+00:00"
-    },
-    {
-      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T23:15:00+00:00"
-    },
-    {
-      "title": "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue",
-      "summary": "Wells Fargo projects the S&amp;P 500 will reach 8,200 to 8,400 by the end of 2027.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T23:08:47+00:00"
-    },
-    {
-      "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-      "summary": "Management laid out a mid-2027 split of NBCUniversal and Sky, with investors now watching restructuring progress, today, Dec. 7.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T22:42:02+00:00"
-    },
-    {
-      "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
-      "summary": "The Nasdaq fell nearly 1.5% as Nvidia's mounting governance controversy and Anthropic's AI slowdown warnings intensified pressure on technology stocks.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "medium",
-      "published": "2026-12-07T22:32:13+00:00"
-    },
-    {
-      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
-      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T22:31:03+00:00"
-    },
-    {
-      "title": "BC-Select Stock Indices",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 5:30:00 PM Monday, December 07. Change High Low  Dow Jones 15 Utilities 1129.",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223014495.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T22:30:14+00:00"
-    },
-    {
-      "title": "Bitcoin treasury firms split on strategy amid market downturn",
-      "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
-      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T22:18:21+00:00"
-    },
-    {
-      "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
-      "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
-      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T22:05:31+00:00"
-    },
-    {
-      "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-      "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "medium",
-      "published": "2026-12-07T21:51:00+00:00"
-    },
-    {
-      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-      "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T21:45:00+00:00"
-    },
-    {
-      "title": "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
-      "summary": "A researcher found Hisense's smart TVs quietly send a \"fingerprint\" of whatever's on screen\u2014including your PS5 games and streaming\u2014to an ad firm, and the usual privacy toggle doesn't turn it off.",
-      "url": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T21:36:04+00:00"
-    },
-    {
-      "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-      "summary": "Micron\u2019s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T21:30:00+00:00"
-    },
-    {
-      "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-      "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T21:27:00+00:00"
-    },
-    {
-      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T21:24:00+00:00"
-    },
-    {
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "summary": "Heavy ETF outflows and weak demand cloud Bitcoin\u2019s recovery as investors await the Fed\u2019s final interest rate decision of the year.",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T21:21:48+00:00"
-    },
-    {
-      "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-      "summary": "\u201cTesla\u2019s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,\u201d one analyst says.",
-      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T21:20:00+00:00"
-    },
-    {
-      "title": "Why Meta\u2019s stock is bucking the tech sector\u2019s weakness and charming investors",
-      "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T21:18:00+00:00"
-    },
-    {
-      "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey\u2019s prediction market challenge",
-      "summary": "In the filing on Monday, Kalshi said the Supreme Court could intervene if the lower courts remain divided following the CFTC's rulemaking.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T21:01:03+00:00"
     },
     {
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -638,265 +934,13 @@
       "published": "2026-12-07T20:42:19+00:00"
     },
     {
-      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-      "summary": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T20:41:02+00:00"
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "summary": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T20:33:41+00:00"
-    },
-    {
-      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
-      "summary": "The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.",
-      "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T20:21:25+00:00"
-    },
-    {
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "source": "CNBC Finance",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-12-07T20:14:20+00:00"
-    },
-    {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
-      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T19:56:18+00:00"
-    },
-    {
-      "title": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T19:33:43+00:00"
-    },
-    {
-      "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-      "summary": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T19:33:03+00:00"
-    },
-    {
-      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T19:09:10+00:00"
-    },
-    {
-      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return",
-      "summary": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang\u2019s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company\u2019s mounting legal troubles.",
-      "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T19:02:09+00:00"
-    },
-    {
-      "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T18:54:56+00:00"
-    },
-    {
-      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-      "summary": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T18:40:03+00:00"
-    },
-    {
-      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-      "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
-      "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T18:29:37+00:00"
-    },
-    {
-      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T18:23:11+00:00"
-    },
-    {
-      "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?",
-      "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
-      "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T18:16:03+00:00"
-    },
-    {
-      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-      "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
-      "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T17:46:04+00:00"
-    },
-    {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T17:17:35+00:00"
-    },
-    {
-      "title": "NYSE owner ICE turns to Circle\u2019s USDC for futures collateral as Wall Street embraces longer hours",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T17:02:30+00:00"
-    },
-    {
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T16:52:29+00:00"
-    },
-    {
-      "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T16:47:27+00:00"
-    },
-    {
-      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-      "summary": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T16:46:42+00:00"
-    },
-    {
-      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-      "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
-      "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T16:46:02+00:00"
-    },
-    {
-      "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T16:37:24+00:00"
-    },
-    {
-      "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T16:32:51+00:00"
-    },
-    {
-      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-      "summary": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T16:30:15+00:00"
-    },
-    {
-      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "summary": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.",
-      "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T16:25:06+00:00"
-    },
-    {
-      "title": "BlackRock, Coinbase and Strategy back Bitcoin developers\u2019 quantum security push",
-      "summary": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T16:17:54+00:00"
-    },
-    {
-      "title": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
-      "summary": "Spotify was the subject of our very first column for CNBC Pro on May 1st, 2025.",
-      "url": "https://www.cnbc.com/2026/12/07/this-is-one-of-the-first-best-stocks-ever-josh-brown-on-how-to-trade-the-recent-breakout.html",
+      "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+      "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker\u2019s German factories open.",
+      "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
       "source": "CNBC World",
-      "category": "equities",
+      "category": "macro",
       "impact": "low",
-      "published": "2026-12-07T16:14:01+00:00"
-    },
-    {
-      "title": "Bitcoin\u2019s extreme moves probably aren't going away. Here's why it matters",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T16:04:35+00:00"
-    },
-    {
-      "title": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T16:00:01+00:00"
+      "published": "2026-12-07T15:55:38+00:00"
     },
     {
       "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
@@ -908,114 +952,6 @@
       "published": "2026-12-07T15:52:45+00:00"
     },
     {
-      "title": "Elon Musk says Bitcoin has \u2018plenty of time\u2019 to address cryptographic threats as Tesla-SpaceX merger talks end",
-      "summary": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T15:38:54+00:00"
-    },
-    {
-      "title": "Tom Lee calls crypto selloff over AI and quantum fears a \u2018fire, ready, aim\u2019 reaction as Bitmine adds 8,623 ETH",
-      "summary": "Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee criticized quantum-related market selling.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T14:56:59+00:00"
-    },
-    {
-      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-      "summary": "Crypto prices fell off a cliff on Friday, largely due to the \u201ccryptography is cracked\u201d rumor mill. Now the NSA is stepping in...",
-      "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T14:37:02+00:00"
-    },
-    {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-      "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T13:51:41+00:00"
-    },
-    {
-      "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-      "summary": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
-      "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T13:51:07+00:00"
-    },
-    {
-      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "summary": "Strategy\u2019s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
-      "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T13:29:45+00:00"
-    },
-    {
-      "title": "Michael Saylor\u2019s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-      "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T13:09:43+00:00"
-    },
-    {
-      "title": "Bitcoin\u2019s AI security risks are harder to predict than quantum threats",
-      "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
-      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T13:08:46+00:00"
-    },
-    {
-      "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T12:43:01+00:00"
-    },
-    {
-      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-      "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
-      "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T11:40:49+00:00"
-    },
-    {
-      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-      "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
-      "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "impact": "high",
-      "published": "2026-12-07T11:38:28+00:00"
-    },
-    {
-      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-      "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
-      "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T11:28:35+00:00"
-    },
-    {
       "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
       "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
       "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
@@ -1025,60 +961,6 @@
       "published": "2026-12-07T11:12:41+00:00"
     },
     {
-      "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
-      "summary": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credit facility.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-07T11:03:45+00:00"
-    },
-    {
-      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-      "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
-      "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T10:40:03+00:00"
-    },
-    {
-      "title": "Japan\u2019s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
-      "summary": "Seturion aims to build a pan-European blockchain-based platform designed to support settlement against onchain money and central bank money.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T10:32:16+00:00"
-    },
-    {
-      "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
-      "summary": "Lloyds has launched a blockchain wallet for corporate clients to use tokenized deposits and trade tokenized money market funds.",
-      "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
-      "source": "The Block",
-      "category": "crypto",
-      "impact": "low",
-      "published": "2026-12-07T10:21:59+00:00"
-    },
-    {
-      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-      "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-      "source": "CNBC World",
-      "category": "commodities",
-      "impact": "low",
-      "published": "2026-12-07T09:36:11+00:00"
-    },
-    {
-      "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-      "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-      "source": "CNBC World",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-07T06:47:44+00:00"
-    },
-    {
       "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
       "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
       "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
@@ -1086,15 +968,6 @@
       "category": "macro",
       "impact": "low",
       "published": "2026-12-07T00:52:54+00:00"
-    },
-    {
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
-      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "source": "Decrypt",
-      "category": "crypto",
-      "impact": "medium",
-      "published": "2026-12-06T16:01:03+00:00"
     },
     {
       "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
@@ -1302,33 +1175,6 @@
       "category": "macro",
       "impact": "low",
       "published": "2026-12-01T17:01:17+00:00"
-    },
-    {
-      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "source": "CNBC Economy",
-      "category": "macro",
-      "impact": "high",
-      "published": "2026-12-01T11:23:18+00:00"
-    },
-    {
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "summary": "South Korea\u2019s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "source": "CNBC Economy",
-      "category": "macro",
-      "impact": "low",
-      "published": "2026-12-01T08:27:32+00:00"
-    },
-    {
-      "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
-      "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-      "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-      "source": "CNBC Finance",
-      "category": "equities",
-      "impact": "low",
-      "published": "2026-11-30T13:39:19+00:00"
     },
     {
       "title": "Elon Musk in a post on X says some of his Trump posts \u2018went too far\u2019 and that he regrets them",
